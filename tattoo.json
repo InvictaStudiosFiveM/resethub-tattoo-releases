@@ -11,10 +11,10 @@
     ]
   },
   "buy": {
-    "monthlyUrl": "",
-    "lifetimeUrl": "",
-    "monthlyPrice": "",
-    "lifetimePrice": "",
+    "monthlyUrl": "https://resethub.tebex.io/package/7925443",
+    "lifetimeUrl": "https://resethub.tebex.io/package/7925445",
+    "monthlyPrice": "$10",
+    "lifetimePrice": "$35",
     "storeUrl": "",
     "invite": "https://discord.gg/jN2qS7nHX5",
     "download": "https://github.com/InvictaStudiosFiveM/resethub-tattoo-releases/releases/latest/download/AssetHub-Setup.exe"
