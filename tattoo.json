@@ -1,6 +1,6 @@
 {
   "appName": "ResetHub Tattoo Creator",
-  "clientId": "",
+  "clientId": "1587560128847159472",
   "guildId": "1578115773904326786",
   "roles": {
     "monthly": [],
@@ -12,7 +12,7 @@
     "monthlyPrice": "",
     "lifetimePrice": "",
     "storeUrl": "",
-    "invite": "https://discord.gg/WbJ4n2cvzS",
+    "invite": "https://discord.gg/jN2qS7nHX5",
     "download": "https://github.com/InvictaStudiosFiveM/resethub-tattoo-releases/releases/latest/download/AssetHub-Setup.exe"
   }
 }
